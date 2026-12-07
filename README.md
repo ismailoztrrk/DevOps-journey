@@ -1,5 +1,3 @@
-# Devops-journey
-My 12-month journey from IT specialist to DevOps engineer: labs, scripts and notes.
 # DevOps Journey 🚀
 
 **From IT operations to DevOps:** a hands-on, public learning log.
